@@ -1,0 +1,301 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#logoi{
+color: #008b8b;
+
+}
+#logov{
+   color: orange;
+   
+}
+
+nav span{
+font-size: 25px;
+}
+/* nav icon hover  effect  */
+.custom-naviconhover{
+  color: orange !important; 
+}
+
+
+/* General Reset */
+
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+
+nav span{
+font-size: 25px;
+}
+/* Hero Section */
+.custom-bg {
+  background: linear-gradient(to right, Black,Black, yellow);
+  color: white; 
+  padding: 10px;
+}
+#logoi{
+color: darkcyan;
+
+}
+#logov{
+   color: orange;
+   
+}
+.custom-bg span{
+font-size: 50px;
+font-weight: bolder;
+}
+.custom-bg i{
+    margin-left: 100px;
+    letter-spacing: 10px;
+}
+.cusotm-p{
+  font-size: 20px;
+  line-height: 2.5;
+}
+/* carrousol  */
+
+/* Carousel container */
+.container-carrossel {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  margin-top: 30px;
+  
+}
+
+/* Static row (no animation now) */
+.carrosel {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start; /* centers the items */
+}
+
+/* Each item */
+.carrosel-item {
+  flex: 0 0 auto;
+  transition: transform 0.3s ease;
+}
+
+/* Passport size image */
+.carrosel-item img {
+  width: 150px;   /* passport width */
+  height: 120px;  /* passport height */
+  /* object-fit: cover; */
+  border-radius: 8px;
+  /* border: 2px solid #ccc; */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Scale effect on hover */
+.carrosel-item:hover img {
+  transform: scale(1.2);
+  /* box-shadow: 0px 6px 18px rgba(0,0,0,0.3); */
+}
+
+
+/* Menu Grid */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  padding: 1rem;
+}
+.menu-item {
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+.menu-item:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+/* Invite Banner */
+.invite-banner {
+  margin: 1rem auto;
+  padding: 1rem;
+  text-align: center;
+  background: #fff3cd;
+  border-radius: 10px;
+}
+.invite-banner img {
+  width: 40px;
+  margin-bottom: 0.5rem;
+}
+
+/* Currency Badge */
+.currency-pill {
+  display: inline-block;
+  background: #ffc84d;
+  color: #0b1220;
+  padding: 6px 12px;
+  margin-top: 6px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+.vip-card {
+  border: none;
+  border-radius: 15px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.vip-card.identity {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+.vip-card.dark-card {
+  background: #1f1f1f;
+}
+.vip-card.p1 { background: linear-gradient(135deg, #9D473A, #D84FCA); }
+.vip-card.p2 { background: linear-gradient(135deg, #8827FF, #5b86e5); }
+.vip-card.p3 { background: linear-gradient(135deg, #0169B0, #5b86e5); }
+.vip-card.p4 { background: linear-gradient(135deg, #4D08D9, #038C9E); }
+.vip-card.p5 { background: linear-gradient(135deg, #228941, #7429C4); }
+.vip-card.p6 { background: linear-gradient(135deg, #9D473A, #D84FCA); }
+.vip-card.p7 { background: linear-gradient(135deg, #8827FF, #5b86e5); }
+.vip-card.p8 { background: linear-gradient(135deg, #4D08D9, #038C9E); }
+.vip-card.p9 { background: linear-gradient(135deg, #228941, #7429C4); }
+.vip-card.p10 { background: linear-gradient(135deg, #9D473A, #D84FCA); }
+/* Profit Section */
+.profit-card {
+  margin: 30px;
+background-color: #23AAF2;
+  /* border: 2px solid black; your solid border */
+  box-shadow: 0 0 15px 15px rgba(255, 140, 0, 0.9); /* orange shadow on all sides */
+}
+
+
+
+.profit-table th {
+  font-weight: bold;
+  color:white;
+  background-color: #23AAF2;
+}
+.profit-table td {
+  color: white;
+  background-color: #23AAF2;
+}
+.profit-table {
+  border: 1px solid black;   /* Main border */
+}
+
+.profit-table th,
+.profit-table td {
+  border: 1px solid black;   
+  text-align: center;
+  vertical-align: middle;
+}
+.table-wrap {
+  overflow-x: auto;
+}
+
+
+@media (max-width: 768px) {
+  .profit-table th,
+  .profit-table td {
+    padding: 4px 2px; 
+    font-size: 10px;  
+  }
+  .profit-card{
+    margin: 5px;
+  }
+}
+@media (max-width: 576px) {
+  .mx-sm-custom {
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+    
+  }
+}
+
+
+/* Footer */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  background: #222;
+  color: white;
+  justify-content: space-around;
+  padding: 0.5rem 0;
+}
+footer button {
+  background: none;
+  border: none;
+  color: white;
+  flex: 1;
+  padding: 0.5rem;
+  font-size: 8px;
+  
+}
+.custom-button{
+  color:White;
+}
+ 
+
+  /* Active button style */
+ footer button.active {
+  color: purple !important;   
+}
+
+footer button.active i {
+  color: orange !important;   
+}
+ footer .btn {
+  outline: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+  
+.vip-info-card {
+  background: transparent;
+  border: 2px dashed yellow;
+  border-radius: 12px;
+  padding: 15px;
+  line-height: 1.6;
+}
+
+.vip-info-card h5 {
+  margin-bottom: 10px;
+}
+.custom-profit-card{
+  background-color: #04B6FF;
+}
+/* My Tab  */
+
+#myTab {
+  background: linear-gradient(to bottom, #111, #000);
+  min-height: 100vh;
+  color: white;
+}
+
+#myTab h6, 
+#myTab p {
+  color: #ddd;
+}
+
+#myTab .text-warning {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+#myTab .list-group-item {
+  border-radius: 0 !important;
+  padding: 1rem;
+}
